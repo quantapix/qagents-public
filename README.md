@@ -308,9 +308,7 @@ the loop:
     with the interactive lane; there is no separate credit pool. The SDK
     lane is parked, not planned. Cron-fired routines are assigned to this
     tier.
-  - **Tier C** — optional API-rate overage. Default off. Cross-bucket use is
-    forbidden — the donation drive's JSON manifest pins the
-    enforcement flag.
+  - **Tier C** — optional API-rate overage. Default off.
 - An adoption ledger tracks per-routine migration notes, token-cost
   deltas, and regression catches.
 
