@@ -586,8 +586,7 @@ Two-license pair, the one dual-license repo in the organisation:
   from the private working tree). Apache 2.0's patent grant is the
   right protection for the code-side artifacts.
 - **`LICENSE-MIT`** — MIT. Covers prose and AI-agentic workflows:
-  the `CLAUDE.md` rule-set, the memory topic files, the memsearch
-  daily memos, and any `.claude/` agent or skill definitions
+  the `CLAUDE.md` rule-set and any `.claude/` agent or skill definitions
   surfaced here. MIT is short, permissive, and well-suited to the
   hybrid prose-and-config category.
 

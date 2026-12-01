@@ -11,9 +11,7 @@ to the [README](./README.md), not a substitute.
 **Product-focused cut, steadily widening.** This repo publishes the redacted
 AI-assistant working context behind the practice — the `CLAUDE.md` rule-set, the
 session-lifecycle skills, and the adopted contracts behind them. The current
-round ships the redacted `CLAUDE.md` graph plus the lifecycle skills; the memory
-and recall trees are allow-list pending and are on no refresh clock at all —
-that is a ruling, not a backlog, and it is stated in full below.
+round ships the redacted `CLAUDE.md` graph plus the lifecycle skills.
 
 ## What's live this round
 
@@ -151,7 +149,6 @@ Refreshed per release run, not on a fixed schedule — gaps of two to four
 weeks have happened, and this repo's commit history is the authority on
 when it last moved. Each run re-renders the `CLAUDE.md` graph, less any
 mirror held for review, and the
-lifecycle skills + their specs. The memory topic-file tree and the recall
-memos are allow-list pending (see above), not on any refresh clock.
+lifecycle skills + their specs.
 Re-rankings, new subprojects, and new cross-subproject conventions land as
 ordinary diffs; the commit log is the change record.
