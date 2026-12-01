@@ -1,7 +1,6 @@
 # qagents-public — status
 
-_Snapshot: 2026-11-21. Refreshed per release run during the
-2026-06-01 → 2026-12-01 drive window._
+_Snapshot: 2026-11-21. Refreshed per release run._
 
 This is the release-narrative status of the umbrella methodology repo: what the
 current cut carries, what's deferred, and the refresh cadence. It is a companion
@@ -102,10 +101,7 @@ that is a ruling, not a backlog, and it is stated in full below.
 
 - **`memory/`** and **`memsearch/`** carry their READMEs and nothing else. That
   is a decision, not a backlog: an entry whose *subject* is a redaction bar
-  cannot be scrubbed of it and stay useful, so those mirrors will only ever be
-  populated from a curated opt-in allow-list — never a deny-sweep over the whole
-  tree. Until that allow-list is authored, the correct size of these subtrees is
-  zero.
+  cannot be scrubbed of it and stay useful.
 
 ## What's excluded (never published)
 

@@ -546,37 +546,10 @@ the public-repo roster, or the contact channel changes.
 
 ## Donation drive
 
-The framework's six-month public donation drive runs 2026-06-01 →
-2026-12-01, with Open Source Collective as the intended fiscal sponsor.
-Four exclusive-use buckets: AI-assistant usage, a third-party
-service line, cloud hosting, and a court-fee bucket.
-
-**The channel is not receiving funds, and the reason is upstream of the
-fiscal sponsor.** The first fiscal-sponsorship application (submitted
-2026-05-23) was declined 2026-06-03 — the host's model is built for
-projects with community involvement, which the project did not yet have,
-and the decline came with an invitation to re-apply. That ruling stopped
-being the operative constraint on 2026-06-16. A fiscal sponsor holds and
-disburses funds at the platform level, but it cannot supply the
-beneficiary with a lawful *receiving* instrument at the disbursement
-boundary; every such instrument requires a government ID the developer is
-presently refused. So a re-application is not something that can lawfully
-be completed today, and an approval would leave approved funds with no
-compliant channel to reach the project.
-
-What follows from that, stated plainly because a donation page is the
-wrong place for an inference: **no donor is or will be charged while this
-holds.** The collective page at <https://opencollective.com/qagents>
-exists and is the public accounting surface; it is not currently a working
-payment channel. The monthly ledger reports $0 inflow for the documented
-reason. The bucket structure, the amounts, and the floor are unchanged —
-what is presently impossible is *receipt*, not the drive's definition. The
-drive's work — the open-source repos, the statutory axiomatization, the
-weekly and monthly accountability cadence — began 2026-06-01. The October
-ledger posted late and one weekly digest was missed; both are disclosed in the
-drive repo's 2026-W46 digest.
-Details, monthly ledgers, and weekly digests are in the
-sibling repo `qdonating-public`.
+The framework's six-month public donation drive ran 2026-06-01 →
+2026-12-01. The drive window has closed. No donated funds were received.
+Its terms, monthly ledgers and weekly digests remain public in the sibling
+repo `qdonating-public`. Work continues; no donated funds are involved.
 
 **Open to outside contributors.** The U.S. Code axiomatization program
 — Lean4 theorems backed by LLM-evaluated predicates over the full Code,
